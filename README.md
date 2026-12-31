@@ -1,6 +1,17 @@
-# Air souris
+# Air mouse 🖐️
 
-Une caméra au-dessus du bureau filme la main vue de dessus : la main posée sert de souris. Windows, Python, MediaPipe.
+**Vous avez toujours été embêté par des câbles ?**
+Vous avez pris une souris sans fil.
+
+**Vous êtes embêté par ce bout de plastique qui traîne sur le bureau ?**
+Passez à l'**air mouse**.
+
+Pas de pile à changer. Pas de molette encrassée. Pas de collègue qui vous la « emprunte ».
+Votre main, vous l'aviez déjà. Et vous savez normalement où vous l'avez laissée.
+
+*(Il vous faut juste une webcam. Qui a un câble. On n'en parle pas.)*
+
+Concrètement : une caméra au-dessus du bureau filme la main vue de dessus, et la main posée sert de souris. Windows, Python, MediaPipe.
 
 ## Gestes
 - Pincer pouce + index, bref : clic gauche.
@@ -22,6 +33,7 @@ Il faut Python (ajouté au PATH) et une webcam.
 - Écran principal seulement.
 - Ne clique pas dans les fenêtres lancées en administrateur.
 - La main sur le clavier, sous la caméra, déplace aussi le curseur : `F8`.
+- Se gratter le nez est désormais une opération à risque.
 
 ## Composant tiers
 `hand_landmarker.task` est le modèle Hand Landmarker de MediaPipe (Google, licence Apache 2.0).
